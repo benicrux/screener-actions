@@ -1,26 +1,26 @@
 {
- "date": "2026-12-12 02:55 UTC",
+ "date": "2026-12-13 01:32 UTC",
  "univers": 26356,
- "avec_donnees": 25931,
- "notees": 23988,
+ "avec_donnees": 25930,
+ "notees": 23981,
  "jamais_lues": 0,
- "introuvables": 231,
+ "introuvables": 232,
  "illisibles": 0,
  "vehicules_ecartes": 194,
  "anomalies": {
-  "graves": 441,
-  "legeres": 54
+  "graves": 448,
+  "legeres": 55
  },
  "jours_restants": 0,
- "cours_du_jour": 26130,
+ "cours_du_jour": 26127,
  "collecte": {
-  "lues": 11983,
-  "introuvables": 0,
+  "lues": 11985,
+  "introuvables": 2,
   "erreurs": 0,
-  "blocages": 17,
+  "blocages": 13,
   "arret": null,
   "detail_erreurs": {},
-  "minutes": 27.6
+  "minutes": 22.3
  },
  "poids": {
   "valorisation": 30,
@@ -31,8 +31,8 @@
   "publication": 10,
   "visibilite": 5
  },
- "usd_par_eur": 1.0775862068965516,
+ "usd_par_eur": 1.079097874177188,
  "depot": "benicrux/screener-actions",
- "passage_complet": "2026-12-12",
+ "passage_complet": "2026-12-13",
  "nuits_difficiles": 0
 }
