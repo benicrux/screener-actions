@@ -1,47 +1,26 @@
 {
- "date": "2026-12-18 10:07 UTC",
+ "date": "2026-12-19 09:35 UTC",
  "univers": 26356,
- "avec_donnees": 25930,
- "notees": 23976,
+ "avec_donnees": 25927,
+ "notees": 23978,
  "jamais_lues": 0,
- "introuvables": 233,
+ "introuvables": 235,
  "illisibles": 0,
- "vehicules_ecartes": 193,
+ "vehicules_ecartes": 194,
  "anomalies": {
-  "graves": 450,
-  "legeres": 56
+  "graves": 448,
+  "legeres": 57
  },
  "jours_restants": 0,
- "cours_du_jour": 26119,
+ "cours_du_jour": 26109,
  "collecte": {
-  "lues": 11507,
-  "introuvables": 0,
-  "erreurs": 478,
+  "lues": 11982,
+  "introuvables": 3,
+  "erreurs": 0,
   "blocages": 15,
   "arret": null,
-  "detail_erreurs": {
-   "8908.TWO": "RuntimeError: HTTP 401",
-   "8892.T": "RuntimeError: HTTP 401",
-   "8935.T": "RuntimeError: HTTP 401",
-   "ALOV": "RuntimeError: HTTP 401",
-   "ALNT.MC": "RuntimeError: HTTP 401",
-   "ALOKINDS.NS": "RuntimeError: HTTP 401",
-   "ALNT": "RuntimeError: HTTP 401",
-   "ALMR": "RuntimeError: HTTP 401",
-   "ALMS": "RuntimeError: HTTP 401",
-   "ALMENDRAL.SN": "RuntimeError: HTTP 401",
-   "9860.HK": "RuntimeError: HTTP 401",
-   "ALLT.TA": "RuntimeError: HTTP 401",
-   "ALLIGO-B.ST": "RuntimeError: HTTP 401",
-   "ALKYLAMINE.NS": "RuntimeError: HTTP 401",
-   "ALKT": "RuntimeError: HTTP 401",
-   "ALK.AX": "RuntimeError: HTTP 401",
-   "ALIVUS.NS": "RuntimeError: HTTP 401",
-   "ALII.JK": "RuntimeError: HTTP 401",
-   "ALIG.ST": "RuntimeError: HTTP 401",
-   "AMAGI.NS": "RuntimeError: HTTP 401"
-  },
-  "minutes": 35.5
+  "detail_erreurs": {},
+  "minutes": 26.0
  },
  "poids": {
   "valorisation": 30,
@@ -52,8 +31,8 @@
   "publication": 10,
   "visibilite": 5
  },
- "usd_par_eur": 1.0722710701265281,
+ "usd_par_eur": 1.066894270777766,
  "depot": "benicrux/screener-actions",
- "passage_complet": "2026-12-18",
+ "passage_complet": "2026-12-19",
  "nuits_difficiles": 0
 }
