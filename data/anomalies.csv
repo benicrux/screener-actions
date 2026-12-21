@@ -45,7 +45,6 @@ symbole,nom,pays,anomalie_grave,anomalies
 142760.KQ,MOA Life Plus Co. Ltd.,Corée du Sud,True,pas de cotation depuis le 12/11/2026
 1448.HK,Fu Shou Yuan International Group Limited,Chine,True,pas de cotation depuis le 19/03/2026
 1476.HK,"Hengtai Securities Co., Ltd",Chine,True,pas de cotation depuis le 01/12/2026
-1583.HK,Qinqin Foodstuffs Group (Cayman) Company Limited,Chine,True,pas de cotation depuis le 27/11/2026
 1668.HK,China South City Holdings Limited,Hong Kong,True,pas de cotation depuis le 11/08/2025
 1748.HK,Xin Yuan Enterprises Group Limited,Chine,True,pas de cotation depuis le 20/02/2025
 1831.HK,ShiFang Holding Limited,Chine,True,pas de cotation depuis le 24/08/2026
@@ -81,8 +80,8 @@ symbole,nom,pays,anomalie_grave,anomalies
 3544.T,"Satudora Holdings Co.,Ltd.",Japon,True,pas de cotation depuis le 24/11/2026
 40T.SI,ISEC Healthcare Ltd.,Singapour,True,pas de cotation depuis le 20/11/2026
 40V.SI,Alset International Limited,Singapour,True,pas de cotation depuis le 04/12/2026
+43E.SI,VCPlus Limited,Malaisie,True,"capitalisation / chiffre d'affaires de 6,5 contre 13,0 chez Yahoo (erreur de devise probable)"
 5202.T,"Nippon Sheet Glass Company, Limited",Japon,True,pas de cotation depuis le 25/09/2026
-5484.T,"Tohoku Steel Co., Ltd.",Japon,True,pas de cotation depuis le 16/10/2026
 5DP.SI,Heeton Holdings Limited,Singapour,True,pas de cotation depuis le 26/10/2026
 5VS.SI,Hafary Holdings Limited,Singapour,True,pas de cotation depuis le 30/11/2026
 5WA.SI,OUE Lippo Healthcare Limited,Singapour,True,pas de cotation depuis le 01/12/2026
@@ -146,9 +145,9 @@ BBFI11B.SA,BB Fundo De Investimento Imobiliario Progressivo,Brésil,True,cours m
 BBHK.F,Deutsche Balaton Aktiengesellschaft,Allemagne,True,cours manquant
 BBNI.JK,PT Bank Negara Indonesia (Persero) Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 2,3 chez Yahoo (erreur de devise probable)"
 BCFF11.SA,Fundo De Investimento Imobiliario - FII BTG Pactual Fundo De Fundos,Brésil,True,cours manquant
-BCIC.JK,PT Bank JTrust Indonesia Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 2,4 chez Yahoo (erreur de devise probable)"
+BCIC.JK,PT Bank JTrust Indonesia Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 2,3 chez Yahoo (erreur de devise probable)"
 BDMN.JK,PT Bank Danamon Indonesia Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 2,3 chez Yahoo (erreur de devise probable)"
-BEKS.JK,"PT. Bank Pembangunan Daerah Banten, Tbk",Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,1 contre 3,5 chez Yahoo (erreur de devise probable)"
+BEKS.JK,"PT. Bank Pembangunan Daerah Banten, Tbk",Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,1 contre 3,8 chez Yahoo (erreur de devise probable)"
 BEVIDESB.MX,"Farmacias Benavides, S.A.B. de C.V.",Mexique,True,pas de cotation depuis le 22/07/2026
 BEZ.L,Beazley plc,Royaume-Uni,True,pas de cotation depuis le 01/10/2026
 BHAT.JK,PT Bhakti Multi Artha Tbk,Indonésie,True,pas de cotation depuis le 29/06/2026
@@ -170,7 +169,6 @@ BRND.TA,Brand Industries Ltd.,Israël,True,pas de cotation depuis le 30/10/2026
 BSLI3.SA,BRB - Banco de Brasilia S.A.,Brésil,True,pas de cotation depuis le 19/11/2026
 BSND,Boston Sand & Gravel Co.,États-Unis,True,pas de cotation depuis le 05/02/2026
 BTPN.JK,PT Bank BTPN Tbk,Indonésie,True,pas de cotation depuis le 20/11/2026
-BVC,BitVentures Limited,Chine,True,cours en dehors de sa fourchette sur un an
 BXP.MX,"Boston Properties, Inc.",États-Unis,True,pas de cotation depuis le 27/06/2025
 BYW.DE,BayWa Aktiengesellschaft,Allemagne,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 0,0 chez Yahoo (erreur de devise probable)"
 CAT-A.ST,Catella AB (publ),Suède,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 0,7 chez Yahoo (erreur de devise probable)"
@@ -437,6 +435,7 @@ VILAS.NS,Vilas Transcore Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
 VINSYS.NS,Vinsys IT Services India Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
 VINYAS.NS,Vinyas Innovative Technologies Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
 VIS.AT,VIS Containers Manufacturing Co. Ltd,Grèce,True,cours manquant
+VLG.L,Venture Life Group plc,Royaume-Uni,True,cours en dehors de sa fourchette sur un an
 VLTFF,Volta Finance Limited,États-Unis,True,pas de cotation depuis le 06/04/2026
 VMARCIND.NS,V-Marc India Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
 VOLCAN.SN,Compania Industrial El Volcan S.A.,Chili,True,pas de cotation depuis le 13/03/2026
@@ -470,7 +469,7 @@ AOMR,Angel Oak Mortgage REIT Inc.,États-Unis,False,rendement de 29 % jugé exce
 ARR,"ARMOUR Residential REIT, Inc.",États-Unis,False,rendement de 25 % jugé exceptionnel
 ARYT.TA,Aryt Industries,Israël,False,rendement de 32 % jugé exceptionnel
 ASGR.JK,PT Astra Graphia Tbk,Indonésie,False,rendement de 26 % jugé exceptionnel
-ASLI.L,abrdn European Logistics Income PLC,Royaume-Uni,False,rendement de 55 % jugé exceptionnel
+ASLI.L,abrdn European Logistics Income PLC,Royaume-Uni,False,rendement de 59 % jugé exceptionnel
 CFIN.JK,PT. Clipan Finance Indonesia Tbk,Indonésie,False,rendement de 27 % jugé exceptionnel
 CIEB.MX,"Corporacion Interamericana de Entretenimiento, S.A.B. de C.V.",Mexique,False,rendement de 28 % jugé exceptionnel
 CTY1S.HE,Citycon Oyj,Finlande,False,rendement de 30 % jugé exceptionnel
@@ -483,7 +482,7 @@ ECC,Eagle Point Credit Company Inc.,États-Unis,False,rendement de 27 % jugé ex
 EIS.F,Eisen- und Huttenwerke AG,Allemagne,False,rendement de 38 % jugé exceptionnel
 FIBRAUP18.MX,"Upsite Mexico, S.A.P.I. de C.V.",Mexique,False,rendement de 70 % jugé exceptionnel
 GBAN.BA,"Naturgy BAN, S.A.",Argentine,False,rendement de 43 % jugé exceptionnel
-GCT.TA,G City Ltd,Israël,False,rendement de 39 % jugé exceptionnel
+GCT.TA,G City Ltd,Israël,False,rendement de 37 % jugé exceptionnel
 GMEX,GMEX ROBOTICS CORPORATION,Australie,False,rendement de 1601640 % jugé exceptionnel
 GQG.AX,GQG Partners Inc.,Australie,False,rendement de 41 % jugé exceptionnel
 GSF.OL,Grieg Seafood ASA,Norvège,False,rendement de 174 % jugé exceptionnel
