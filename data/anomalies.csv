@@ -12,6 +12,7 @@ symbole,nom,pays,anomalie_grave,anomalies
 035620.KQ,Barunson Entertainment & Arts Corporation,Corée du Sud,True,pas de cotation depuis le 22/10/2026
 036690.KQ,"COMMAX Co.,Ltd",Corée du Sud,True,cours manquant ; pas de cotation depuis le 29/10/2025
 043220.KQ,"TS Nexgen Co., Ltd.",Corée du Sud,True,pas de cotation depuis le 31/03/2025
+048550.KQ,"SM Culture & Contents Co., Ltd.",Corée du Sud,True,pas de cotation depuis le 08/12/2026
 049180.KQ,"Cellumed Co., Ltd.",Corée du Sud,True,pas de cotation depuis le 16/03/2026
 0612.HK,Carmen Century Investment Limited,Hong Kong,True,pas de cotation depuis le 27/06/2025
 0626.HK,Public Financial Holdings Limited,Hong Kong,True,pas de cotation depuis le 24/11/2026
@@ -42,7 +43,7 @@ symbole,nom,pays,anomalie_grave,anomalies
 1271.HK,Grand Ming Group Holdings Limited,Hong Kong,True,pas de cotation depuis le 27/11/2026
 1377.HK,"Guangdong Dtech Technology Co., Ltd.",Chine,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,2 contre 9,2 chez Yahoo (erreur de devise probable)"
 142760.KQ,MOA Life Plus Co. Ltd.,Corée du Sud,True,pas de cotation depuis le 12/11/2026
-1448.HK,Fu Shou Yuan International Group Limited,Chine,True,pas de cotation depuis le 19/03/2026
+1448.HK,Fu Shou Yuan International Group Limited,Chine,True,cours manquant
 1668.HK,China South City Holdings Limited,Hong Kong,True,pas de cotation depuis le 11/08/2025
 1702.HK,Dongguang Chemical Limited,Chine,True,pas de cotation depuis le 07/12/2026
 1748.HK,Xin Yuan Enterprises Group Limited,Chine,True,pas de cotation depuis le 20/02/2025
@@ -52,11 +53,9 @@ symbole,nom,pays,anomalie_grave,anomalies
 1861.HK,Precious Dragon Technology Holdings Limited,Chine,True,pas de cotation depuis le 22/10/2026
 1CO1.F,Covestro AG,Allemagne,True,pas de cotation depuis le 11/11/2026
 1J9.F,Jiayuan International Group Limited,Hong Kong,True,cours manquant
-1UC.BE,"Cue Biopharma, Inc.",États-Unis,True,cours manquant
 2160.HK,MicroPort CardioFlow Medtech Corporation,Chine,True,pas de cotation depuis le 31/08/2026
 2172.HK,MicroPort NeuroTech Limited,Chine,True,pas de cotation depuis le 31/08/2026
 2179.HK,"Jiangsu Recbio Technology Co., Ltd.",Chine,True,pas de cotation depuis le 16/11/2026
-2197.HK,"Clover Biopharmaceuticals, Ltd.",Chine,True,cours en dehors de sa fourchette sur un an
 2252.HK,"Shanghai MicroPort MedBot (Group) Co., Ltd.",Chine,True,pas de cotation depuis le 31/08/2026
 225430.KQ,"KMPHARMACEUTICAL Co.,Ltd.",Corée du Sud,True,pas de cotation depuis le 14/09/2026
 234920.KQ,"Zaigle Co., Ltd.",Corée du Sud,True,pas de cotation depuis le 29/10/2025
@@ -69,16 +68,16 @@ symbole,nom,pays,anomalie_grave,anomalies
 258830.KQ,"Sejong Medical Co., Ltd.",Corée du Sud,True,cours manquant ; pas de cotation depuis le 29/10/2025
 2592.HK,Cloudbreak Pharma Inc.,États-Unis,True,pas de cotation depuis le 09/09/2026
 2613.HK,Contiocean,Chine,True,pas de cotation depuis le 02/12/2026
-2627.HK,Ab&B Bio-Tech Co. Ltd. JS,Chine,True,cours manquant
+2627.HK,Ab&B Bio-Tech Co. Ltd. JS,Chine,True,pas de cotation depuis le 31/03/2026
 2629.HK,Mirxes Holding Company Limited,Singapour,True,pas de cotation depuis le 31/03/2026
 263050.KQ,"Eutilex.Co.,Ltd.",Corée du Sud,True,pas de cotation depuis le 06/02/2026
-2635.HK,Nuobikan Artificial,Chine,True,cours en dehors de sa fourchette sur un an
+2881.HK,Wuhan Youji Holdings Ltd.,Chine,True,pas de cotation depuis le 08/12/2026
 2898.HK,"Sunho Biologics, Inc.",Chine,True,pas de cotation depuis le 06/03/2026
 2990.T,Aida Sekkei Co. Ltd.,Japon,True,pas de cotation depuis le 25/11/2026
 2JI.F,"Bank of Jinzhou Co., Ltd.",Chine,True,cours manquant
+301655.SZ,Suzhou Lvkon Transmission Tech Co.,Chine,True,"capitalisation / chiffre d'affaires de 0,3 contre 1,9 chez Yahoo (erreur de devise probable)"
 308100.KQ,"Hyungji Global Co., Ltd.",Corée du Sud,True,pas de cotation depuis le 22/10/2026
 3544.T,"Satudora Holdings Co.,Ltd.",Japon,True,pas de cotation depuis le 24/11/2026
-393890.KQ,"W-Scope Chungju Plant Co., Ltd.",Corée du Sud,True,cours en dehors de sa fourchette sur un an
 40T.SI,ISEC Healthcare Ltd.,Singapour,True,pas de cotation depuis le 20/11/2026
 40V.SI,Alset International Limited,Singapour,True,pas de cotation depuis le 04/12/2026
 5202.T,"Nippon Sheet Glass Company, Limited",Japon,True,pas de cotation depuis le 25/09/2026
@@ -90,10 +89,8 @@ symbole,nom,pays,anomalie_grave,anomalies
 6044.T,Sanki Service Corporation,Japon,True,pas de cotation depuis le 26/11/2026
 6696.HK,Many Idea Cloud Holdings Limited,Chine,True,pas de cotation depuis le 30/03/2026
 6883.HK,Eternal Beauty Holdings Limited,Îles Caïmans,True,pas de cotation depuis le 16/03/2026
-6898.HK,China Aluminum Cans Holdings Limited,Chine,True,pas de cotation depuis le 03/12/2026
 690D.DE,"Haier Smart Home Co., Ltd. Class D",Chine,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 0,1 chez Yahoo (erreur de devise probable)"
 6CB.F,Global Cord Blood Corporation,Hong Kong,True,cours manquant
-6SJA.F,SelectQuote Inc,États-Unis,True,pas de cotation depuis le 16/11/2026
 7523.T,"Art Vivant Co., Ltd.",Japon,True,pas de cotation depuis le 10/11/2026
 75Y.F,Comarch S.A.,Pologne,True,cours manquant
 8141.T,"Shinko Shoji Co., Ltd.",Japon,True,pas de cotation depuis le 28/10/2026
@@ -105,6 +102,7 @@ symbole,nom,pays,anomalie_grave,anomalies
 9583.SR,United Mining Industries Company,Arabie saoudite,True,pas de cotation depuis le 19/11/2026
 9625.SR,Itmam Consultancy Co.,Arabie saoudite,True,pas de cotation depuis le 29/11/2026
 9881.HK,Rongta Technology (Xiamen) Group Co.,Chine,True,pas de cotation depuis le 31/03/2026
+9882.HK,Best Linking Group Holdings Limited,Hong Kong,True,pas de cotation depuis le 08/12/2026
 A1OS.DE,All for One Group SE,Allemagne,True,pas de cotation depuis le 01/12/2026
 ACA.MX,"Arcosa, Inc.",États-Unis,True,pas de cotation depuis le 08/09/2026
 ACCELSAB.MX,"Accel, S.A.B. de C.V.",Mexique,True,pas de cotation depuis le 31/12/2025
@@ -114,7 +112,6 @@ ADHI.JK,PT Adhi Karya (Persero) Tbk,Indonésie,True,pas de cotation depuis le 21
 ADKT,The Adirondack Trust Company,États-Unis,True,pas de cotation depuis le 05/02/2026
 ADL.F,ADLER Real Estate AG,Allemagne,True,cours manquant
 ADN.SI,First Sponsor Group Limited,Singapour,True,pas de cotation depuis le 04/12/2026
-AES,The AES Corporation,États-Unis,True,pas de cotation depuis le 04/12/2026
 AGA.V,Silver47 Exploration Corp.,Canada,True,pas de cotation depuis le 09/11/2026
 AGRIP,"AgriBank, FCB",États-Unis,True,cours manquant
 AIMTRON.NS,Aimtron Electronics Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
@@ -127,53 +124,46 @@ ALLUX.PA,Installux S.A.,France,True,pas de cotation depuis le 23/10/2026
 ALRPR.TA,Alrov Properties and Lodgings Ltd.,Israël,True,pas de cotation depuis le 28/10/2026
 ALVDM.PA,Voyageurs du Monde SA,France,True,pas de cotation depuis le 04/12/2026
 AMBP3.SA,Ambipar Participacoes e Empreendimentos S.A.,Brésil,True,pas de cotation depuis le 19/11/2026
-AMIF.L,Amicorp FS (UK) plc,Royaume-Uni,True,pas de cotation depuis le 19/11/2026
 AMS.VI,ams-OSRAM AG,Autriche,True,cours manquant
 ANEP.AT,Anonimi Naftiliaki Etaria Kritis S.A.,Grèce,True,cours manquant
 APIC.JK,PT Pacific Strategic Financial Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 2,9 chez Yahoo (erreur de devise probable)"
-ASPCU,A SPAC III Acquisition Corp.,États-Unis,True,pas de cotation depuis le 23/11/2026
 ATCD,Altair Corp.,États-Unis,True,pas de cotation depuis le 05/02/2026
 ATEK,Athena Technology Acquisition Corp. II,États-Unis,True,cours en dehors de sa fourchette sur un an ; pas de cotation depuis le 07/12/2026
 ATH.TO,Athabasca Oil Corporation,Canada,True,pas de cotation depuis le 04/12/2026
 ATKR.MX,Atkore Inc.,États-Unis,True,pas de cotation depuis le 30/03/2026
 AUC.AX,Ausgold Limited,Australie,True,pas de cotation depuis le 02/12/2026
+AUTR,Autris,États-Unis,True,"capitalisation / chiffre d'affaires de 101,3 contre 230,3 chez Yahoo (erreur de devise probable)"
 AVOI,"Advanced Voice Recognition Systems, Inc.",États-Unis,True,cours manquant
+AYR-A.CN,Ayr Wellness Inc.,États-Unis,True,pas de cotation depuis le 05/06/2025
 B49.SI,World Precision Machinery Limited,Chine,True,pas de cotation depuis le 23/11/2026
 B4B.F,Metro AG,Allemagne,True,cours manquant
-BAC.BA,Boeing Co. Cedear Each 6 Rep 1,États-Unis,True,cours en dehors de sa fourchette sur un an
 BBFI11B.SA,BB Fundo De Investimento Imobiliario Progressivo,Brésil,True,cours manquant
 BBHK.F,Deutsche Balaton Aktiengesellschaft,Allemagne,True,cours manquant
 BBNI.JK,PT Bank Negara Indonesia (Persero) Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 2,3 chez Yahoo (erreur de devise probable)"
 BCFF11.SA,Fundo De Investimento Imobiliario - FII BTG Pactual Fundo De Fundos,Brésil,True,cours manquant
-BCIC.JK,PT Bank JTrust Indonesia Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 2,3 chez Yahoo (erreur de devise probable)"
-BDMN.JK,PT Bank Danamon Indonesia Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 2,3 chez Yahoo (erreur de devise probable)"
-BEKS.JK,"PT. Bank Pembangunan Daerah Banten, Tbk",Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,1 contre 3,8 chez Yahoo (erreur de devise probable)"
+BCIC.JK,PT Bank JTrust Indonesia Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 2,4 chez Yahoo (erreur de devise probable)"
+BDMN.JK,PT Bank Danamon Indonesia Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 2,2 chez Yahoo (erreur de devise probable)"
+BEKS.JK,"PT. Bank Pembangunan Daerah Banten, Tbk",Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,1 contre 3,6 chez Yahoo (erreur de devise probable)"
 BEVIDESB.MX,"Farmacias Benavides, S.A.B. de C.V.",Mexique,True,pas de cotation depuis le 22/07/2026
 BEZ.L,Beazley plc,Royaume-Uni,True,pas de cotation depuis le 01/10/2026
 BHAT.JK,PT Bhakti Multi Artha Tbk,Indonésie,True,pas de cotation depuis le 29/06/2026
 BIP-PE.TO,Brookfield Infrastructure Partners L.P. Preferred Shares (BIP.PR.E),Bermudes,True,pas de cotation depuis le 20/11/2026
-BIPC,Brookfield Infrastructure Corporation,États-Unis,True,pas de cotation depuis le 20/11/2026
-BKHA,Black Hawk Acquisition Corporation,États-Unis,True,pas de cotation depuis le 20/11/2026
 BKSL.JK,PT Sentul City Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 1,8 chez Yahoo (erreur de devise probable)"
 BMG173841013.SW,BW LPG Limited,Bermudes,True,cours manquant
 BNBR.JK,PT Bakrie & Brothers Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 2,0 chez Yahoo (erreur de devise probable)"
-BNGA.JK,PT Bank CIMB Niaga Tbk Class A,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 2,1 chez Yahoo (erreur de devise probable)"
+BNGA.JK,PT Bank CIMB Niaga Tbk Class A,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 2,2 chez Yahoo (erreur de devise probable)"
 BNII.JK,PT Bank Maybank Indonesia Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 1,4 chez Yahoo (erreur de devise probable)"
-BNLI.JK,PT Bank Permata Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 5,0 chez Yahoo (erreur de devise probable)"
-BNT,Brookfield Wealth Solutions Ltd.,Bermudes,True,pas de cotation depuis le 02/12/2026
-BOLD,Boundless Bio Inc.,États-Unis,True,cours en dehors de sa fourchette sur un an
+BNLI.JK,PT Bank Permata Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 4,9 chez Yahoo (erreur de devise probable)"
+BNT.TO,Brookfield Wealth Solutions Ltd.,Bermudes,True,pas de cotation depuis le 02/12/2026
 BOLSASTGO.SN,"Bolsa de Comercio de Santiago, Bolsa de Valores",Chili,True,pas de cotation depuis le 23/07/2024
-BOSCHLTD.NS,Bosch Limited,Inde,True,"cours en dehors de sa fourchette sur un an ; PER de 3,5 contre 58,6 chez Yahoo"
-BOW,Bowhead Specialty Holdings Inc.,États-Unis,True,pas de cotation depuis le 27/11/2026
 BRC.V,Blackrock Silver Corp.,Canada,True,pas de cotation depuis le 14/10/2026
 BRND.TA,Brand Industries Ltd.,Israël,True,pas de cotation depuis le 30/10/2026
 BSLI3.SA,BRB - Banco de Brasilia S.A.,Brésil,True,pas de cotation depuis le 19/11/2026
 BSND,Boston Sand & Gravel Co.,États-Unis,True,pas de cotation depuis le 05/02/2026
 BTPN.JK,PT Bank BTPN Tbk,Indonésie,True,pas de cotation depuis le 20/11/2026
-BVC,BitVentures Limited,Chine,True,cours en dehors de sa fourchette sur un an
 BXP.MX,"Boston Properties, Inc.",États-Unis,True,pas de cotation depuis le 27/06/2025
 BYW.DE,BayWa Aktiengesellschaft,Allemagne,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 0,0 chez Yahoo (erreur de devise probable)"
-CAT-A.ST,Catella AB (publ),Suède,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 0,7 chez Yahoo (erreur de devise probable)"
+CAT-A.ST,Catella AB (publ),Suède,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 0,8 chez Yahoo (erreur de devise probable)"
 CBA.L,Ceiba Investments,Australie,True,pas de cotation depuis le 10/06/2026
 CE2.F,CropEnergies AG,Allemagne,True,cours manquant
 CEDU.SI,Dasin Retail Trust,Singapour,True,pas de cotation depuis le 18/07/2025
@@ -184,8 +174,8 @@ CHX.F,Ciech S.A.,Pologne,True,cours manquant
 CINTAC.SN,Cintac S.A.,Chili,True,pas de cotation depuis le 02/12/2026
 CITZ,Citizens Bancshares Corporation,États-Unis,True,capitalisation incohérente avec le cours et le nombre d'actions
 CKNQP,"CoBank, ACB",États-Unis,True,cours manquant
+CLABO.MI,CLABO SPA,Italie,True,pas de cotation depuis le 13/06/2025
 CLPE,"Clear Peak Energy, Inc.",États-Unis,True,cours manquant
-CMRF,"CIM Real Estate Finance Trust, Inc.",États-Unis,True,"capitalisation / chiffre d'affaires de 2,0 contre 0,0 chez Yahoo (erreur de devise probable)"
 CNB.AX,Carnaby Resources Limited,Australie,True,pas de cotation depuis le 30/10/2026
 CNBW,CNB Corp.,États-Unis,True,pas de cotation depuis le 05/02/2026
 CNDA,Concord Acquisition Corp II,États-Unis,True,capitalisation incohérente avec le cours et le nombre d'actions
@@ -194,9 +184,7 @@ CNXX,CONX Corp.,États-Unis,True,pas de cotation depuis le 05/02/2026
 COC.F,L'Occitane International S.A.,Luxembourg,True,cours manquant
 COLLADO.MX,"G Collado, S.A.B. de C.V.",Mexique,True,pas de cotation depuis le 28/10/2025
 CRDE,"Cardinal Ethanol, LLC",États-Unis,True,pas de cotation depuis le 22/04/2025
-CRI.PA,Chargeurs SA,France,True,pas de cotation depuis le 22/10/2026
 CRISTALES.SN,Cristalerias de Chile S.A.,Chili,True,pas de cotation depuis le 03/12/2026
-CSBR,"Champions Oncology, Inc.",États-Unis,True,cours en dehors de sa fourchette sur un an
 CTNK.F,centrotherm international AG,Allemagne,True,pas de cotation depuis le 07/12/2026
 CUSI,"Cuisine Solutions, Inc.",États-Unis,True,pas de cotation depuis le 05/02/2026
 CVH4.F,CST GROUP LIMITED,Hong Kong,True,cours manquant
@@ -206,9 +194,6 @@ DFV.F,DFV Deutsche Familienversicherung AG,Allemagne,True,cours manquant
 DHT-UN.TO,DRI Healthcare Trust,Canada,True,capitalisation incohérente avec le cours et le nombre d'actions
 DPEL.NS,Divine Power Energy Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
 DRAGARWQ.NS,Dr Agarwals Eye Hospital Limited,Inde,True,pas de cotation depuis le 17/11/2026
-DSGR,Distribution Solutions Group Inc.,États-Unis,True,pas de cotation depuis le 30/11/2026
-DV,"DoubleVerify Holdings, Inc.",États-Unis,True,pas de cotation depuis le 27/11/2026
-EBMT,"Eagle Bancorp Montana, Inc.",États-Unis,True,pas de cotation depuis le 23/11/2026
 EDNR.MI,Edison S.p.A.,Italie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 0,4 chez Yahoo (erreur de devise probable)"
 EFFWA.NS,Effwa Infra & Research Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
 EFG.PA,Eagle Football Group S.A.,France,True,pas de cotation depuis le 26/10/2026
@@ -227,7 +212,6 @@ ENELDXCH.SN,Enel Distribucion Chile S.A.,Chili,True,pas de cotation depuis le 31
 ENG.WA,Energa S.A.,Pologne,True,pas de cotation depuis le 29/09/2026
 ENRGA.PR,"ENERGOAQUA, a.s.",Tchéquie,True,pas de cotation depuis le 04/12/2026
 EQPA6.SA,Equatorial Pará Distribuidora de Energia S.A.,Brésil,True,"capitalisation incohérente avec le cours et le nombre d'actions ; pas de cotation depuis le 27/10/2026 ; capitalisation / chiffre d'affaires de 0,0 contre 1,1 chez Yahoo (erreur de devise probable)"
-ESSBIO-C.SN,Essbio S.A.,Chili,True,pas de cotation depuis le 19/10/2026
 ESVAL-C.SN,Esval S.A.,Chili,True,pas de cotation depuis le 24/08/2026
 EUR.AX,European Lithium Limited,Australie,True,pas de cotation depuis le 27/10/2026
 EXCE,"EXCO Resources, Inc.",États-Unis,True,pas de cotation depuis le 05/02/2026
@@ -273,25 +257,19 @@ HSW.IR,Hostelworld Group plc,Irlande,True,pas de cotation depuis le 30/11/2026
 HUM.ST,Humana AB (publ),Suède,True,pas de cotation depuis le 27/10/2026
 HWG.L,Harworth Group plc,Royaume-Uni,True,pas de cotation depuis le 11/11/2026
 HWX.TO,Headwater Exploration Inc.,Canada,True,pas de cotation depuis le 20/11/2026
-HZO,"MarineMax, Inc.",États-Unis,True,pas de cotation depuis le 30/11/2026
 IANSA.SN,Empresas Iansa S.A.,Chili,True,pas de cotation depuis le 17/11/2026
 IBST.JK,PT Inti Bangun Sejahtera Tbk,Indonésie,True,pas de cotation depuis le 20/04/2026
 IFA.HM,LS Invest AG,Allemagne,True,capitalisation incohérente avec le cours et le nombre d'actions
 INC.MI,Innovatec SpA,Italie,True,pas de cotation depuis le 30/11/2026
-IPFX,Inflection Point Acquisition Corp. VI,États-Unis,True,pas de cotation depuis le 20/11/2026
-IPXG,Inflection Point Acquisition Corp. VII,États-Unis,True,pas de cotation depuis le 02/12/2026
-IPXGU,Inflection Point Acquisition Corp. VII Unit,États-Unis,True,pas de cotation depuis le 02/12/2026
 IR5B.IR,Irish Continental Group Plc,Irlande,True,pas de cotation depuis le 20/11/2026
+ISLAX.IC,Icelandic Salmon,Islande,True,pas de cotation depuis le 30/11/2026
 IVQ.TO,Invesque Inc.,Canada,True,pas de cotation depuis le 25/11/2026
 IVX.F,InVision Aktiengesellschaft,Allemagne,True,cours manquant
-JBS,JBS N.V.,Pays-Bas,True,"capitalisation / chiffre d'affaires de 0,5 contre 0,2 chez Yahoo (erreur de devise probable)"
 JISLDVREQS.NS,Jain Irrigation Systems Limited,Inde,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 0,2 chez Yahoo (erreur de devise probable)"
 JMT2.SG,"Johnson, Matthey PLC Registered",Royaume-Uni,True,pas de cotation depuis le 14/08/2026
-JUVA.CN,Juva Life Inc.,Canada,True,cours manquant
 JWEL.TO,Jamieson Wellness Inc.,Canada,True,pas de cotation depuis le 30/11/2026
 KAMP.AT,Reds S.A.,Grèce,True,cours manquant
 KARNIKA.NS,Karnika Industries Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
-KCAC-UN,Kensington Capital Acquisition Corp.,États-Unis,True,pas de cotation depuis le 03/12/2026
 KCO.F,Klockner & Co SE,Allemagne,True,pas de cotation depuis le 12/08/2026
 KEFI,Keweenaw Financial Corporation,États-Unis,True,pas de cotation depuis le 05/02/2026
 KERVT.IS,Kerevitas Gida Sanayi ve Ticaret A.S.,Turquie,True,cours manquant
@@ -301,18 +279,14 @@ KNF1L.VS,AB Klaipedos nafta,Lituanie,True,cours manquant
 KODYTECH.NS,Kody Technolab Ltd.,Inde,True,pas de cotation depuis le 19/07/2024
 LB.TO,Laurentian Bank of Canada,Canada,True,pas de cotation depuis le 03/11/2026
 LH.MX,Laboratory Corporation of America Holdings,États-Unis,True,pas de cotation depuis le 18/11/2026
-LICI.NS,Life Insurance Corporation Of India,Inde,True,"capitalisation / chiffre d'affaires de 0,2 contre 0,5 chez Yahoo (erreur de devise probable)"
 LNA1L.VS,AB Linas Agro Group,Lituanie,True,cours manquant
 LPPF.JK,PT MDS Retailing Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 0,6 chez Yahoo (erreur de devise probable)"
 LVT.F,Leigh Creek Energy Limited,Australie,True,cours manquant
 LX4A.F,Luxfer Holdings PLC,Royaume-Uni,True,pas de cotation depuis le 18/11/2026
-MACI,Melar Acquisition Corp. I,États-Unis,True,pas de cotation depuis le 20/11/2026
 MAGH,Magnitude International Ltd,Singapour,True,pas de cotation depuis le 20/11/2026
-MAHSCOOTER.NS,Maharashtra Scooters Ltd.,Inde,True,pas de cotation depuis le 07/12/2026
 MAYA.JK,PT Bank Mayapada Internasional Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 1,5 chez Yahoo (erreur de devise probable)"
 MCDIF,Mcdermott International Ltd.,États-Unis,True,pas de cotation depuis le 05/02/2026
 MDMG.ME,MD Medical Group Investments Plc,Chypre,True,pas de cotation depuis le 08/07/2022
-MEGACPO.MX,"Megacable Holdings, S. A. B. de C. V.",Mexique,True,capitalisation incohérente avec le cours et le nombre d'actions
 MF6.F,MagForce AG,Allemagne,True,cours manquant
 MFBP,"M&F Bancorp, Inc.",États-Unis,True,pas de cotation depuis le 01/12/2026
 MFG.AX,Magellan Financial Group Limited,Australie,True,pas de cotation depuis le 30/10/2026
@@ -320,6 +294,7 @@ MHC-UN.TO,Flagship Communities,États-Unis,True,capitalisation incohérente avec
 MINSAB.MX,"Grupo Minsa, S.A.B. de C.V.",Mexique,True,pas de cotation depuis le 21/09/2026
 MIPAZ.IS,Milpa Ticari ve Sinai Urunler Pazarlama Sanayi ve Ticaret A.S.,Turquie,True,cours manquant
 MIRI.L,Mirriad Advertising plc,Royaume-Uni,True,pas de cotation depuis le 20/05/2026
+MKTX.MX,MarketAxess Holdings Inc.,États-Unis,True,pas de cotation depuis le 28/04/2026
 MLCFM.PA,CFM Indosuez Wealth Management SA,Monaco,True,pas de cotation depuis le 04/12/2026
 MLCNT.PA,Consort NT SA,France,True,pas de cotation depuis le 28/04/2026
 MLGRC.PA,Groupe Carnivor Societe Anonyme,France,True,pas de cotation depuis le 23/10/2026
@@ -328,12 +303,14 @@ MLHYD.PA,Hydraulique P.B Societe anonyme,France,True,pas de cotation depuis le 0
 MLPL.JK,PT Multipolar Tbk Class A,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 0,1 chez Yahoo (erreur de devise probable)"
 MLPLC.PA,Placoplatre SA,France,True,pas de cotation depuis le 16/11/2026
 MLTH.TA,Malam-Team Holdings Ltd,Israël,True,pas de cotation depuis le 21/10/2026
+MNOV,"MediciNova, Inc.",États-Unis,True,"cours en dehors de sa fourchette sur un an ; capitalisation / chiffre d'affaires de 30,6 contre 77,2 chez Yahoo (erreur de devise probable)"
 MSON-A.ST,Midsona AB (publ),Suède,True,"capitalisation incohérente avec le cours et le nombre d'actions ; pas de cotation depuis le 04/12/2026 ; capitalisation / chiffre d'affaires de 0,0 contre 0,5 chez Yahoo (erreur de devise probable)"
 MSR.V,Minsud Resources Corp.,Canada,True,pas de cotation depuis le 25/11/2026
 MTG-A.ST,Modern Times Group MTG AB (publ),Suède,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 1,0 chez Yahoo (erreur de devise probable)"
 MTR.BA,Matba Rofex S.A.,Argentine,True,cours manquant
 NAU.V,Nevgold Corp.,Canada,True,pas de cotation depuis le 30/11/2026
 NAVARINO.SN,Navarino S.A.,Chili,True,pas de cotation depuis le 05/11/2026
+NAVIGO-PREF.ST,Navigo Invest Pref,Suède,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,3 contre 18,3 chez Yahoo (erreur de devise probable)"
 NB2.F,Northern Data AG,Allemagne,True,pas de cotation depuis le 06/08/2026
 NF4.DE,Netfonds AG,Allemagne,True,pas de cotation depuis le 02/12/2026
 NG.TO,Novagold Resources Inc,Canada,True,pas de cotation depuis le 03/12/2026
@@ -359,10 +336,8 @@ PCCL.NS,Petro Carbon & Chemicals Ltd.,Inde,True,pas de cotation depuis le 23/07/
 PCOK,"Pacific Oak Strategic Opportunity REIT, Inc.",États-Unis,True,pas de cotation depuis le 04/05/2026
 PEMB.L,Pembroke VCT plc,Royaume-Uni,True,pas de cotation depuis le 07/12/2026
 PENN.MX,"Penn National Gaming, Inc.",États-Unis,True,pas de cotation depuis le 09/11/2026
-PFSE.DE,PFISTERER Holding SE,Allemagne,True,pas de cotation depuis le 07/10/2026
 PINE.L,Pinewood Technologies Group PLC,Royaume-Uni,True,pas de cotation depuis le 08/10/2026
 PLAIS.AT,Plaisio Computers S.A.,Grèce,True,cours manquant
-PLATIND.NS,Platinum Industries Limited,Inde,True,capitalisation incohérente avec le cours et le nombre d'actions
 PLC.MI,PLC S.p.A.,Italie,True,pas de cotation depuis le 16/11/2026
 PLWN,Pinelawn Cemetery,États-Unis,True,pas de cotation depuis le 05/02/2026
 POLL.JK,PT Pollux Properties Indonesia Tbk,Indonésie,True,pas de cotation depuis le 01/07/2024
@@ -371,7 +346,6 @@ PRIZOR.NS,Prizor Viztech Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
 PROV.NS,Proventus Agrocom Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
 PSAN.DE,PSI Software AG,Allemagne,True,pas de cotation depuis le 17/11/2026
 PSBQ,"PSB Holdings, Inc.",États-Unis,True,pas de cotation depuis le 04/12/2026
-PSNL,"Personalis, Inc.",États-Unis,True,pas de cotation depuis le 30/11/2026
 PTPP.JK,PT PP (Persero) Tbk,Indonésie,True,pas de cotation depuis le 02/10/2026
 PV.MX,"Pena Verde, S.A.B.",Mexique,True,pas de cotation depuis le 02/12/2026
 QAGR11.SA,Quasar Agro - Fundo De Investimento Imobiliario,Brésil,True,cours manquant
@@ -384,18 +358,19 @@ RCT.AX,Reef Casino Trust,Australie,True,pas de cotation depuis le 17/11/2026
 REC.MI,Recordati Industria Chimica e Farmaceutica S.p.A.,Italie,True,pas de cotation depuis le 19/11/2026
 REMUS.NS,Remus Pharmaceuticals Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
 REVX.V,Rev Exploration Corp.,Canada,True,pas de cotation depuis le 06/11/2026
-RLYB,Rallybio Corporation,États-Unis,True,pas de cotation depuis le 20/11/2026
+RLAINV.CO,Ress Life Investments A/S,Danemark,True,cours manquant
 ROOT.TO,Roots Corporation,Canada,True,pas de cotation depuis le 27/10/2026
 RWY.MI,Reway Group S.p.A.,Italie,True,pas de cotation depuis le 28/10/2026
 SAAKSHI.NS,Saakshi Medtech & Panels Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
 SAB1L.VS,AB Siauliu Bankas,Lituanie,True,cours manquant
 SACI.PA,Fiducial Office Solutions,France,True,pas de cotation depuis le 21/10/2026
 SAVE.L,Savannah Energy PLC,Royaume-Uni,True,pas de cotation depuis le 30/06/2026
+SBCL.NS,Shivalik Bimetal Controls Limited,Inde,True,"capitalisation / chiffre d'affaires de 3,3 contre 9,9 chez Yahoo (erreur de devise probable) ; PER de 19,4 contre 58,6 chez Yahoo"
 SBOX,QuantumKore Inc.,États-Unis,True,cours manquant
 SCOTIABKCL.SN,"Scotiabank Chile, S.A.",Chili,True,pas de cotation depuis le 10/11/2026
 SCPJ,Scope Industries,États-Unis,True,pas de cotation depuis le 05/02/2026
 SDR.L,Schroders plc,Royaume-Uni,True,pas de cotation depuis le 01/10/2026
-SEB-C.ST,Skandinaviska Enskilda Banken AB Class C,Suède,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,1 contre 5,5 chez Yahoo (erreur de devise probable)"
+SEB-C.ST,Skandinaviska Enskilda Banken AB Class C,Suède,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,1 contre 5,6 chez Yahoo (erreur de devise probable)"
 SGR-U.TO,Slate Grocery REIT,Canada,True,capitalisation incohérente avec le cours et le nombre d'actions
 SHUKRAPHAR.BO,Shukra Pharmaceuticals Limited,Inde,True,pas de cotation depuis le 19/11/2026
 SIPD.JK,PT Sreeya Sewu Indonesia Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 0,2 chez Yahoo (erreur de devise probable)"
@@ -405,14 +380,16 @@ SMCB.JK,PT Solusi Bangun Indonesia Tbk,Indonésie,True,pas de cotation depuis le
 SMMA.JK,PT Sinar Mas Multiartha Tbk,Indonésie,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,1 contre 4,0 chez Yahoo (erreur de devise probable)"
 SNR.L,Senior Plc,Royaume-Uni,True,pas de cotation depuis le 07/10/2026
 SO7.F,Nan Hai Corporation Limited,Chine,True,cours manquant
+SOL.CN,SOL Global Investments Corp.,Canada,True,pas de cotation depuis le 06/04/2026
 SPI.L,Spire Healthcare Group PLC,Royaume-Uni,True,pas de cotation depuis le 04/12/2026
 SQZ.L,Serica Energy plc,Royaume-Uni,True,pas de cotation depuis le 26/10/2026
 SUPR.JK,PT Solusi Tunas Pratama Tbk,Indonésie,True,pas de cotation depuis le 14/04/2025
 SWIOU,"Southwest Iowa Renewable Energy, LLC",États-Unis,True,pas de cotation depuis le 03/01/2025
 T43.SI,Yunnan Energy International Co. Limited,Hong Kong,True,pas de cotation depuis le 30/10/2026
+TAAT.CN,TAAT Global Alternatives Inc.,Canada,True,pas de cotation depuis le 09/05/2025
 TAC.NS,TAC Infosec Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
 TAPAC-R.BK,Tapaco Public Company Limited,Thaïlande,True,pas de cotation depuis le 23/07/2024
-TECH,Bio-Techne Corporation,États-Unis,True,pas de cotation depuis le 01/12/2026
+TBSP.BK,TBSP Public Company Limited,Thaïlande,True,pas de cotation depuis le 08/12/2026
 TECK-A.TO,Teck Resources Ltd,Canada,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 2,3 chez Yahoo (erreur de devise probable)"
 TEL2-A.ST,Tele2 AB (publ),Suède,True,"capitalisation incohérente avec le cours et le nombre d'actions ; capitalisation / chiffre d'affaires de 0,0 contre 3,9 chez Yahoo (erreur de devise probable)"
 TENERGY.AT,Terna Energy Societe Anonyme Commercial Technical Company,Grèce,True,cours manquant
@@ -433,7 +410,6 @@ U-U.TO,Sprott Physical Uranium Trust USD (U.U),Canada,True,capitalisation incoh�
 UBS.MC,"Urbas Grupo Financiero, S.A.",Espagne,True,pas de cotation depuis le 30/04/2025
 UNPA,UNB Corp.,États-Unis,True,pas de cotation depuis le 05/02/2026
 V3S.F,Vectron Systems AG,Allemagne,True,pas de cotation depuis le 30/09/2024
-VAL,Valaris Limited,Bermudes,True,pas de cotation depuis le 30/11/2026
 VAU.AX,Vault Minerals Limited,Australie,True,pas de cotation depuis le 17/11/2026
 VBNK.TO,VersaBank,Canada,True,pas de cotation depuis le 16/11/2026
 VILAS.NS,Vilas Transcore Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
@@ -457,20 +433,19 @@ YSIL.MC,"Silicius Real Estate SOCIMI, S.A.",Espagne,True,pas de cotation depuis 
 YVRS.MC,"Elix Vintage Residencial SOCIMI, S.A.",Espagne,True,cours manquant
 ZAL.OL,Zalaris ASA,Norvège,True,pas de cotation depuis le 10/11/2026
 ZTECH.NS,Z-Tech (India) Ltd.,Inde,True,pas de cotation depuis le 23/07/2024
-0138.KL,Zetrix AI Berhad,Malaisie,False,rendement de 83 % jugé exceptionnel
-035810.KQ,"EASY HOLDINGS Co., Ltd.",Corée du Sud,False,rendement de 30 % jugé exceptionnel
-1114.HK,Brilliance China Automotive Holdings Limited,Hong Kong,False,rendement de 35 % jugé exceptionnel
+0138.KL,Zetrix AI Berhad,Malaisie,False,rendement de 96 % jugé exceptionnel
+035810.KQ,"EASY HOLDINGS Co., Ltd.",Corée du Sud,False,rendement de 29 % jugé exceptionnel
+1086.HK,Goodbaby International Holdings Limited,Chine,False,rendement de 27 % jugé exceptionnel
+1114.HK,Brilliance China Automotive Holdings Limited,Hong Kong,False,rendement de 34 % jugé exceptionnel
 1982.HK,Nameson Holdings Limited,Hong Kong,False,rendement de 29 % jugé exceptionnel
 2139.HK,"Bank of Gansu Co., Ltd.",Chine,False,rendement de 56 % jugé exceptionnel
-2559.HK,Dida Inc.,Chine,False,rendement de 145 % jugé exceptionnel
-338100.KS,"NH Prime REIT Co., Ltd.",Corée du Sud,False,rendement de 50 % jugé exceptionnel
-3389.HK,Hengdeli Holdings Limited,Hong Kong,False,rendement de 403 % jugé exceptionnel
-5141.KL,Dayang Enterprise Holdings Bhd,Malaisie,False,rendement de 26 % jugé exceptionnel
-6831.HK,Green Tea Group Limited,Chine,False,rendement de 27 % jugé exceptionnel
+2559.HK,Dida Inc.,Chine,False,rendement de 149 % jugé exceptionnel
+338100.KS,"NH Prime REIT Co., Ltd.",Corée du Sud,False,rendement de 49 % jugé exceptionnel
+3389.HK,Hengdeli Holdings Limited,Hong Kong,False,rendement de 386 % jugé exceptionnel
 AKAST.OL,Akastor ASA,Norvège,False,rendement de 42 % jugé exceptionnel
 AOMR,Angel Oak Mortgage REIT Inc.,États-Unis,False,rendement de 29 % jugé exceptionnel
 ARR,"ARMOUR Residential REIT, Inc.",États-Unis,False,rendement de 25 % jugé exceptionnel
-ARYT.TA,Aryt Industries,Israël,False,rendement de 32 % jugé exceptionnel
+ARYT.TA,Aryt Industries,Israël,False,rendement de 33 % jugé exceptionnel
 ASGR.JK,PT Astra Graphia Tbk,Indonésie,False,rendement de 27 % jugé exceptionnel
 ASLI.L,abrdn European Logistics Income PLC,Royaume-Uni,False,rendement de 55 % jugé exceptionnel
 CFIN.JK,PT. Clipan Finance Indonesia Tbk,Indonésie,False,rendement de 27 % jugé exceptionnel
@@ -486,9 +461,8 @@ EIS.F,Eisen- und Huttenwerke AG,Allemagne,False,rendement de 38 % jugé exceptio
 FIBRAUP18.MX,"Upsite Mexico, S.A.P.I. de C.V.",Mexique,False,rendement de 70 % jugé exceptionnel
 GBAN.BA,"Naturgy BAN, S.A.",Argentine,False,rendement de 43 % jugé exceptionnel
 GCT.TA,G City Ltd,Israël,False,rendement de 37 % jugé exceptionnel
-GMEX,GMEX ROBOTICS CORPORATION,Australie,False,rendement de 1601640 % jugé exceptionnel
 GQG.AX,GQG Partners Inc.,Australie,False,rendement de 41 % jugé exceptionnel
-GSF.OL,Grieg Seafood ASA,Norvège,False,rendement de 174 % jugé exceptionnel
+GSF.OL,Grieg Seafood ASA,Norvège,False,rendement de 168 % jugé exceptionnel
 HBRE3.SA,HBR Realty Empreendimentos Imobiliarios S.A.,Brésil,False,rendement de 135 % jugé exceptionnel
 HMYD.BA,HARMONY GOLD MNG,Afrique du Sud,False,rendement de 85 % jugé exceptionnel
 IEP,Icahn Enterprises L.P.,États-Unis,False,rendement de 93 % jugé exceptionnel
@@ -497,6 +471,7 @@ MAV4.L,Maven Income & Growth VCT 4,Royaume-Uni,False,rendement de 321 % jugé ex
 MDNE3.SA,Moura Dubeux Engenharia S.A.,Brésil,False,rendement de 25 % jugé exceptionnel
 MPCES.OL,MPC Energy Solutions NV,Pays-Bas,False,rendement de 812 % jugé exceptionnel
 OXSQ,Oxford Square Capital Corp.,États-Unis,False,rendement de 28 % jugé exceptionnel
+PCO.WA,Pepco Group NV,Pologne,False,rendement de 203 % jugé exceptionnel
 PNOR.OL,PetroNor E&P Limited,Royaume-Uni,False,rendement de 28 % jugé exceptionnel
 POMO3.SA,Marcopolo S.A.,Brésil,False,rendement de 31 % jugé exceptionnel
 PSEC,Prospect Capital Corporation,États-Unis,False,rendement de 35 % jugé exceptionnel
@@ -508,6 +483,5 @@ T14.SI,Tianjin Zhong Xin Pharmaceutical Group Corporation Limited,Chine,False,re
 TOEN.TA,Tomer Energy Royalties (2012) Ltd.,Israël,False,rendement de 35 % jugé exceptionnel
 TPVG,TriplePoint Venture Growth BDC Corp.,États-Unis,False,rendement de 41 % jugé exceptionnel
 VITROA.MX,"Vitro, S.A.B. de C.V.",Mexique,False,rendement de 703 % jugé exceptionnel
-VULC3.SA,Vulcabras Azaleia S.A.,Brésil,False,rendement de 36 % jugé exceptionnel
 WFCNP,Wells Fargo & Company PFD DIV EQUALIZ,États-Unis,False,rendement de 56 % jugé exceptionnel
 YHTI.MC,Hotei Properties Group Socimi S.A.,Espagne,False,rendement de 42 % jugé exceptionnel
