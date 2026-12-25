@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24",
+ "maj": "2026-12-25",
  "indices": {
   "sp500": {
    "nom": "S&P 500",
@@ -8,14 +8,18 @@
    "membres": [
     "0Y4Q.L",
     "0Y5X.L",
+    "2IS.DE",
     "2M6.DE",
+    "3EC.DE",
+    "4VK.DE",
+    "60A.DE",
+    "847.DE",
     "A",
     "AAPL",
     "ABBV",
     "ABNB",
     "ABT",
     "ACGL",
-    "ACN",
     "ADBE",
     "ADI",
     "ADM",
@@ -23,7 +27,7 @@
     "ADSK",
     "AEE",
     "AEP",
-    "AES",
+    "AEX.DE",
     "AFL",
     "AIG",
     "AIZ",
@@ -32,7 +36,6 @@
     "ALB",
     "ALGN",
     "ALL",
-    "ALLE",
     "AMAT",
     "AMCR",
     "AMD",
@@ -42,7 +45,6 @@
     "AMT",
     "AMZN",
     "ANET",
-    "AON",
     "AOS",
     "APA",
     "APD",
@@ -50,7 +52,6 @@
     "APO",
     "APP",
     "APTV",
-    "ARE",
     "ARES",
     "ATO",
     "AVGO",
@@ -81,12 +82,12 @@
     "BSX",
     "BX",
     "BXP",
+    "BZ4.DE",
     "C",
     "CAH",
     "CARR",
     "CASY",
     "CAT",
-    "CB",
     "CBOE",
     "CBRE",
     "CCI",
@@ -125,6 +126,7 @@
     "CRL",
     "CRM",
     "CRWD",
+    "CSA.DE",
     "CSCO",
     "CSGP",
     "CSX",
@@ -175,7 +177,6 @@
     "ERIE",
     "ES",
     "ESS",
-    "ETN",
     "ETR",
     "EVRG",
     "EW",
@@ -211,6 +212,7 @@
     "GEHC",
     "GEN",
     "GEV",
+    "GEY.DE",
     "GILD",
     "GIS",
     "GL",
@@ -220,7 +222,6 @@
     "GOOG",
     "GPC",
     "GPN",
-    "GRMN",
     "GS",
     "GWW",
     "HAL",
@@ -289,6 +290,7 @@
     "LITE",
     "LLY",
     "LMT",
+    "LNG",
     "LNT",
     "LOW",
     "LRCX",
@@ -314,7 +316,6 @@
     "MMM",
     "MNST",
     "MO",
-    "MOS",
     "MPC",
     "MPWR",
     "MRK",
@@ -328,6 +329,7 @@
     "MTB",
     "MTD",
     "MU",
+    "N4U.DE",
     "NCLH",
     "NDAQ",
     "NDSN",
@@ -392,8 +394,10 @@
     "REGN",
     "RF",
     "RJF",
+    "RKT",
     "RL",
     "RMD",
+    "ROIV",
     "ROK",
     "ROL",
     "ROP",
@@ -409,6 +413,7 @@
     "SKYD",
     "SLB",
     "SMCI",
+    "SN",
     "SNA",
     "SNDK",
     "SNPS",
@@ -420,9 +425,7 @@
     "STE",
     "STLD",
     "STT",
-    "STX",
     "STZ",
-    "SW",
     "SWK",
     "SWKS",
     "SYF",
@@ -431,8 +434,6 @@
     "T",
     "TDG",
     "TDY",
-    "TECH",
-    "TEL",
     "TER",
     "TFC",
     "TGT",
@@ -449,7 +450,6 @@
     "TSCO",
     "TSLA",
     "TSN",
-    "TT",
     "TTWO",
     "TWLO",
     "TXN",
@@ -507,18 +507,20 @@
     "ZBRA",
     "ZTS"
    ],
-   "lu": "2026-11-25",
+   "lu": "2026-12-25",
    "lues": 503,
    "manquantes": [
     "FRT Federal Realty Investment Trust"
    ],
-   "echec_depuis": null
+   "echec_depuis": null,
+   "erreur": null
   },
   "nasdaq100": {
    "nom": "Nasdaq-100",
    "continent": "Amérique du Nord",
    "description": "Les 100 plus grandes sociétés non financières du Nasdaq, surtout technologiques",
    "membres": [
+    "847.DE",
     "AAPL",
     "ABNB",
     "ADBE",
@@ -527,11 +529,11 @@
     "ADSK",
     "AEP",
     "ALAB",
-    "ALNY",
     "AMAT",
     "AMD",
     "AMGN",
     "AMZN",
+    "ANT",
     "APP",
     "ARM",
     "ASML.AS",
@@ -546,13 +548,11 @@
     "COST",
     "CPRT",
     "CRWD",
-    "CRWV",
     "CSCO",
     "CSX",
     "CTAS",
     "DASH",
     "DDOG",
-    "DXCM",
     "EXC",
     "FANG",
     "FAST",
@@ -560,7 +560,9 @@
     "FTNT",
     "GEHC",
     "GILD",
+    "GM",
     "GOOG",
+    "HLT",
     "HON",
     "HONA",
     "IDXX",
@@ -569,11 +571,12 @@
     "ISRG",
     "KDP",
     "KLAC",
+    "KMB",
     "LIN.DE",
     "LITE",
     "LRCX",
     "MAR",
-    "MCHP",
+    "MDLN",
     "MDLZ",
     "META",
     "MLB1.DE",
@@ -584,10 +587,8 @@
     "MSFT",
     "MSTR",
     "MU",
-    "NBIS",
     "NFLX",
     "NVDA",
-    "ODFL",
     "ORLY",
     "PANW",
     "PAYX",
@@ -606,7 +607,6 @@
     "SNDK",
     "SNPS",
     "SPCX",
-    "STX",
     "TER",
     "TMUS",
     "TRI.TO",
@@ -618,12 +618,14 @@
     "WDAY",
     "WDC",
     "WMT",
-    "XEL"
+    "XEL",
+    "YDX.DE"
    ],
-   "lu": "2026-11-25",
+   "lu": "2026-12-25",
    "lues": 101,
    "manquantes": [],
-   "echec_depuis": null
+   "echec_depuis": null,
+   "erreur": null
   },
   "dow": {
    "nom": "Dow Jones",
@@ -661,10 +663,11 @@
     "V",
     "WMT"
    ],
-   "lu": "2026-11-25",
+   "lu": "2026-12-25",
    "lues": 30,
    "manquantes": [],
-   "echec_depuis": null
+   "echec_depuis": null,
+   "erreur": null
   },
   "tsx60": {
    "nom": "S&P/TSX 60",
@@ -731,16 +734,18 @@
     "WPM.TO",
     "WSP.TO"
    ],
-   "lu": "2026-11-25",
+   "lu": "2026-12-25",
    "lues": 59,
    "manquantes": [],
-   "echec_depuis": null
+   "echec_depuis": null,
+   "erreur": null
   },
   "eurostoxx50": {
    "nom": "Euro Stoxx 50",
    "continent": "Europe",
    "description": "Les 50 plus grandes sociétés de la zone euro",
    "membres": [
+    "1AE.DE",
     "ABI.BR",
     "AD.AS",
     "ADS.DE",
@@ -748,7 +753,6 @@
     "AI.PA",
     "AIR.DE",
     "ALV.DE",
-    "ARGX",
     "ASML.AS",
     "BAS.DE",
     "BAYN.DE",
@@ -792,10 +796,11 @@
     "TTE.PA",
     "UCG.MI"
    ],
-   "lu": "2026-11-25",
+   "lu": "2026-12-25",
    "lues": 50,
    "manquantes": [],
-   "echec_depuis": null
+   "echec_depuis": null,
+   "erreur": null
   },
   "cac40": {
    "nom": "CAC 40",
@@ -819,8 +824,8 @@
     "EL.PA",
     "EN.PA",
     "ENGI.PA",
-    "ENX.PA",
-    "ERF.PA",
+    "ENXB.DE",
+    "ESF0.DE",
     "FGR.PA",
     "GLE.PA",
     "HO.PA",
@@ -843,10 +848,11 @@
     "URW.PA",
     "VIE.PA"
    ],
-   "lu": "2026-11-25",
+   "lu": "2026-12-25",
    "lues": 40,
    "manquantes": [],
-   "echec_depuis": null
+   "echec_depuis": null,
+   "erreur": null
   },
   "dax": {
    "nom": "DAX",
@@ -894,10 +900,11 @@
     "VOW.DE",
     "ZAL.DE"
    ],
-   "lu": "2026-11-25",
+   "lu": "2026-12-25",
    "lues": 40,
    "manquantes": [],
-   "echec_depuis": null
+   "echec_depuis": null,
+   "erreur": null
   },
   "ftse100": {
    "nom": "FTSE 100",
@@ -950,7 +957,6 @@
     "HWDN.L",
     "IAG.MC",
     "ICG.L",
-    "IGG.L",
     "IHG.L",
     "III.L",
     "IMB.L",
@@ -1002,14 +1008,16 @@
     "WPP.L",
     "WTB.L"
    ],
-   "lu": "2026-11-25",
+   "lu": "2026-12-25",
    "lues": 100,
    "manquantes": [
+    "AMC Airtel Mobile Commerce",
     "ALW Alliance Witan",
     "FCIT F & C Investment Trust",
     "SMT Scottish Mortgage Investment Trust"
    ],
-   "echec_depuis": null
+   "echec_depuis": null,
+   "erreur": null
   },
   "smi": {
    "nom": "SMI",
@@ -1037,10 +1045,11 @@
     "UBSG.SW",
     "ZURN.SW"
    ],
-   "lu": "2026-11-25",
+   "lu": "2026-12-25",
    "lues": 20,
    "manquantes": [],
-   "echec_depuis": null
+   "echec_depuis": null,
+   "erreur": null
   },
   "nikkei225": {
    "nom": "Nikkei 225",
@@ -1273,10 +1282,11 @@
     "9983.T",
     "9984.T"
    ],
-   "lu": "2026-11-25",
+   "lu": "2026-12-25",
    "lues": 225,
    "manquantes": [],
-   "echec_depuis": null
+   "echec_depuis": null,
+   "erreur": null
   },
   "hangseng": {
    "nom": "Hang Seng",
@@ -1370,7 +1380,7 @@
     "SHG.F",
     "TCOM"
    ],
-   "lu": "2026-11-25",
+   "lu": "2026-12-25",
    "lues": 85,
    "manquantes": [
     "823 Link REIT",
@@ -1378,7 +1388,8 @@
     "1024 Kuaishou",
     "6690 Haier"
    ],
-   "echec_depuis": null
+   "echec_depuis": null,
+   "erreur": null
   },
   "nifty50": {
    "nom": "NIFTY 50",
@@ -1436,10 +1447,11 @@
     "TRENT.NS",
     "ULTRACEMCO.NS"
    ],
-   "lu": "2026-11-25",
+   "lu": "2026-12-25",
    "lues": 50,
    "manquantes": [],
-   "echec_depuis": null
+   "echec_depuis": null,
+   "erreur": null
   },
   "asx50": {
    "nom": "S&P/ASX 50",
@@ -1496,12 +1508,13 @@
     "XRO.AX",
     "XYZ"
    ],
-   "lu": "2026-11-25",
+   "lu": "2026-12-25",
    "lues": 49,
    "manquantes": [
     "VAS Vanguard Australian Shares"
    ],
-   "echec_depuis": null
+   "echec_depuis": null,
+   "erreur": null
   }
  }
 }
