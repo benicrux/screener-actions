@@ -1,47 +1,26 @@
 {
- "date": "2026-12-26 10:23 UTC",
+ "date": "2026-12-27 10:37 UTC",
  "univers": 26329,
- "avec_donnees": 25895,
- "notees": 23934,
+ "avec_donnees": 25894,
+ "notees": 23863,
  "jamais_lues": 0,
- "introuvables": 241,
+ "introuvables": 242,
  "illisibles": 0,
  "vehicules_ecartes": 193,
  "anomalies": {
-  "graves": 449,
+  "graves": 453,
   "legeres": 51
  },
  "jours_restants": 0,
- "cours_du_jour": 26085,
+ "cours_du_jour": 26081,
  "collecte": {
-  "lues": 11750,
-  "introuvables": 1,
-  "erreurs": 235,
-  "blocages": 14,
+  "lues": 11983,
+  "introuvables": 2,
+  "erreurs": 0,
+  "blocages": 15,
   "arret": null,
-  "detail_erreurs": {
-   "6016.T": "RuntimeError: HTTP 401",
-   "601616.SS": "RuntimeError: HTTP 401",
-   "601619.SS": "RuntimeError: HTTP 401",
-   "6016.TWO": "RuntimeError: HTTP 401",
-   "601678.SS": "RuntimeError: HTTP 401",
-   "601686.SS": "RuntimeError: HTTP 401",
-   "6017.SR": "RuntimeError: HTTP 401",
-   "601718.SS": "RuntimeError: HTTP 401",
-   "601882.SS": "RuntimeError: HTTP 401",
-   "601778.SS": "RuntimeError: HTTP 401",
-   "601789.SS": "RuntimeError: HTTP 401",
-   "601801.SS": "RuntimeError: HTTP 401",
-   "601798.SS": "RuntimeError: HTTP 401",
-   "601827.SS": "RuntimeError: HTTP 401",
-   "601860.SS": "RuntimeError: HTTP 401",
-   "601828.SS": "RuntimeError: HTTP 401",
-   "600860.SS": "RuntimeError: HTTP 401",
-   "600859.SS": "RuntimeError: HTTP 401",
-   "601700.SS": "RuntimeError: HTTP 401",
-   "600865.SS": "RuntimeError: HTTP 401"
-  },
-  "minutes": 32.4
+  "detail_erreurs": {},
+  "minutes": 25.9
  },
  "poids": {
   "valorisation": 30,
@@ -54,6 +33,6 @@
  },
  "usd_par_eur": 1.070434596446157,
  "depot": "benicrux/screener-actions",
- "passage_complet": "2026-12-26",
+ "passage_complet": "2026-12-27",
  "nuits_difficiles": 0
 }
