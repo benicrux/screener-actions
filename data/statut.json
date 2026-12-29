@@ -1,26 +1,47 @@
 {
- "date": "2026-12-28 11:41 UTC",
+ "date": "2026-12-29 11:24 UTC",
  "univers": 26329,
- "avec_donnees": 25896,
- "notees": 23835,
+ "avec_donnees": 25870,
+ "notees": 23937,
  "jamais_lues": 0,
- "introuvables": 243,
+ "introuvables": 244,
  "illisibles": 0,
- "vehicules_ecartes": 190,
+ "vehicules_ecartes": 215,
  "anomalies": {
-  "graves": 442,
-  "legeres": 52
+  "graves": 447,
+  "legeres": 53
  },
  "jours_restants": 0,
- "cours_du_jour": 26081,
+ "cours_du_jour": 26079,
  "collecte": {
-  "lues": 11987,
-  "introuvables": 1,
-  "erreurs": 0,
-  "blocages": 12,
+  "lues": 11565,
+  "introuvables": 2,
+  "erreurs": 419,
+  "blocages": 14,
   "arret": null,
-  "detail_erreurs": {},
-  "minutes": 22.5
+  "detail_erreurs": {
+   "300746.SZ": "RuntimeError: HTTP 401",
+   "300772.SZ": "RuntimeError: HTTP 401",
+   "300781.SZ": "RuntimeError: HTTP 401",
+   "300780.SZ": "RuntimeError: HTTP 401",
+   "300755.SZ": "RuntimeError: HTTP 401",
+   "300756.SZ": "RuntimeError: HTTP 401",
+   "300758.SZ": "RuntimeError: HTTP 401",
+   "300766.SZ": "RuntimeError: HTTP 401",
+   "300694.SZ": "RuntimeError: HTTP 401",
+   "300767.SZ": "RuntimeError: HTTP 401",
+   "300695.SZ": "RuntimeError: HTTP 401",
+   "300771.SZ": "RuntimeError: HTTP 401",
+   "300770.SZ": "RuntimeError: HTTP 401",
+   "300725.SZ": "RuntimeError: HTTP 401",
+   "300753.SZ": "RuntimeError: HTTP 401",
+   "300727.SZ": "RuntimeError: HTTP 401",
+   "300730.SZ": "RuntimeError: HTTP 401",
+   "300729.SZ": "RuntimeError: HTTP 401",
+   "300731.SZ": "RuntimeError: HTTP 401",
+   "300853.SZ": "RuntimeError: HTTP 401"
+  },
+  "minutes": 32.5
  },
  "poids": {
   "valorisation": 30,
@@ -33,6 +54,6 @@
  },
  "usd_par_eur": 1.0680337498664958,
  "depot": "benicrux/screener-actions",
- "passage_complet": "2026-12-28",
+ "passage_complet": "2026-12-29",
  "nuits_difficiles": 0
 }
