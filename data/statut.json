@@ -1,26 +1,47 @@
 {
- "date": "2026-12-30 11:03 UTC",
+ "date": "2026-12-31 11:07 UTC",
  "univers": 26329,
- "avec_donnees": 25864,
- "notees": 23858,
+ "avec_donnees": 25888,
+ "notees": 23928,
  "jamais_lues": 0,
- "introuvables": 244,
+ "introuvables": 246,
  "illisibles": 0,
- "vehicules_ecartes": 221,
+ "vehicules_ecartes": 195,
  "anomalies": {
-  "graves": 458,
+  "graves": 455,
   "legeres": 53
  },
  "jours_restants": 0,
  "cours_du_jour": 26075,
  "collecte": {
-  "lues": 11988,
-  "introuvables": 0,
-  "erreurs": 0,
-  "blocages": 12,
+  "lues": 11926,
+  "introuvables": 3,
+  "erreurs": 56,
+  "blocages": 15,
   "arret": null,
-  "detail_erreurs": {},
-  "minutes": 22.3
+  "detail_erreurs": {
+   "ALRPR.TA": "RuntimeError: HTTP 401",
+   "ALM.MC": "RuntimeError: HTTP 401",
+   "ART.MC": "RuntimeError: HTTP 401",
+   "APPF": "RuntimeError: HTTP 401",
+   "APPN": "RuntimeError: HTTP 401",
+   "APTV": "RuntimeError: HTTP 401",
+   "APTX.TO": "RuntimeError: HTTP 401",
+   "AQ.ST": "RuntimeError: HTTP 401",
+   "AQN.TO": "RuntimeError: HTTP 401",
+   "AR": "RuntimeError: HTTP 401",
+   "BIRK": "RuntimeError: HTTP 401",
+   "ARCB": "RuntimeError: HTTP 401",
+   "ARDT": "RuntimeError: HTTP 401",
+   "ARE.TO": "RuntimeError: HTTP 401",
+   "AMV0.DE": "RuntimeError: HTTP 401",
+   "ARLP": "RuntimeError: HTTP 401",
+   "ARG.AX": "RuntimeError: HTTP 401",
+   "ARIS.TO": "RuntimeError: HTTP 401",
+   "APOLLOTYRE.NS": "RuntimeError: HTTP 401",
+   "BOBS": "RuntimeError: HTTP 401"
+  },
+  "minutes": 23.2
  },
  "poids": {
   "valorisation": 30,
@@ -31,8 +52,8 @@
   "publication": 10,
   "visibilite": 5
  },
- "usd_par_eur": 1.0614584439019212,
+ "usd_par_eur": 1.0595465140919686,
  "depot": "benicrux/screener-actions",
- "passage_complet": "2026-12-30",
+ "passage_complet": "2026-12-31",
  "nuits_difficiles": 0
 }
